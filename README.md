@@ -1,2 +1,5 @@
 # vault-updates
-Atualizacoes oficiais do Vault para Windows
+
+Official Vault releases for Windows and Linux.
+
+This repository contains public installation packages and release notes. The source code remains private.
